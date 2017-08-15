@@ -47,9 +47,16 @@ and check the entry.
         $ buku -S blank
   Use option `-u` to tag these bookmarks.
 
+#### Auto-import browser bookmarks
+
+To automatically import bookmarks from Firefox and Google Chrome, run:
+
+    $ buku --ai
+Alternatively, `buku` can also import html bookmark exports from Firefox and Google Chrome.
+
 #### Export bookmarks to browser
 
-`buku` can export (or import) bookmarks in HTML format recognized by Firefox, Google Chrome and Internet Explorer.
+`buku` can export bookmarks in HTML format recognized by Firefox, Google Chrome and Internet Explorer.
 
 To export all bookmarks, run:
 
