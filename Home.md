@@ -14,5 +14,3 @@ This is the place to find internal details on how Buku works, GUI integration, h
   - [Export bookmarks to browser](https://github.com/jarun/Buku/wiki/System-integration#export-bookmarks-to-browser)                           
   - [Sync database across systems](https://github.com/jarun/Buku/wiki/System-integration#sync-database-across-systems)                         
 - [Third-party integration](https://github.com/jarun/Buku/wiki/Third-party-integration)
-
-Have fun! :)
