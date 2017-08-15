@@ -47,7 +47,7 @@ and check the entry.
         $ buku -S blank
   Use option `-u` to tag these bookmarks.
 
-#### Migrate bookmarks to webbrowser
+#### Export bookmarks to browser
 
 `buku` can export (or import) bookmarks in HTML format recognized by Firefox, Google Chrome and Internet Explorer.
 
