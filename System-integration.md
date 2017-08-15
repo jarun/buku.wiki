@@ -1,5 +1,3 @@
-### GUI integration
-
 ![buku](http://i.imgur.com/8Y6PTPw.png)
 
 `buku` can be integrated in a GUI environment with simple tweaks.
