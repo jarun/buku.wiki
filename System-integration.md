@@ -1,5 +1,12 @@
 ![buku](http://i.imgur.com/8Y6PTPw.png)
 
+### ToC
+
+- [Bookmark from anywhere](#bookmark-from-anywhere)
+- [Auto-import browser bookmarks](#auto-import-browser-bookmarks)
+- [Export bookmarks to browser](#export-bookmarks-to-browser)
+- [Sync database across systems](#sync-database-across-systems)
+
 `buku` can be integrated in a GUI environment with simple tweaks.
 
 #### Bookmark from anywhere
