@@ -5,6 +5,8 @@
 - [Bookmark from anywhere](#bookmark-from-anywhere)
 - [Auto-import browser bookmarks](#auto-import-browser-bookmarks)
 - [Export bookmarks to browser](#export-bookmarks-to-browser)
+- [Sync bookmarks with a web service](#sync-bookmarks-with-a-web-service)
+- [Set the preferred editor](#set-the-preferred-editor)
 - [Sync database across systems](#sync-database-across-systems)
 
 `buku` can be integrated in a GUI environment with simple tweaks.
@@ -70,6 +72,21 @@ To export specific tags, run:
 
     $ buku --export path_to_bookmarks.html --tag tag 1, tag 2
 Once exported, import the html file in your browser.
+
+### Sync bookmarks with a web service
+
+Many web-based bookmark management services understand Mozilla's standard bookmarks HTML format. You can sync your `buku` database with these services using the `--import` and `--export` options above.
+
+If the service you are using doesn't understand it, probably send a request to the technical team to support the format.
+
+### Set the preferred editor
+
+Set the environment variable `EDITOR` to your preferred editor to add/edit bookmarks using the `--write/-w` option:
+
+    export EDITOR=vim
+or
+
+    export EDITOR=mousepad
 
 ### Sync database across systems
 
