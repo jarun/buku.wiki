@@ -88,7 +88,7 @@ or
 
     export EDITOR=mousepad
 
-Some editors may need to be opened in blocking mode. See issue [#210](https://github.com/jarun/Buku/issues/210) and examples.
+Some GUI editors may need to be opened in blocking mode. See issue [#210](https://github.com/jarun/Buku/issues/210) and examples.
 
 ### Sync database across systems
 
