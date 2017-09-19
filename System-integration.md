@@ -88,6 +88,8 @@ or
 
     export EDITOR=mousepad
 
+Some editors may need to be opened in blocking mode. See issue [#210](https://github.com/jarun/Buku/issues/210) and examples.
+
 ### Sync database across systems
 
 `buku` has the capability to import records from another `buku` database file. However, users with a cloud service client installed on multiple systems can keep the database synced across these systems automatically. To achieve this store the actual database file in a synced directory and create a symbolic link to it in the location where the database file would exist otherwise. For example, `$HOME/.local/share/buku/bookmarks.db` can be a symbolic link to `~/synced_dir/bookmarks.db`.
