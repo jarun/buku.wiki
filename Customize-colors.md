@@ -50,3 +50,11 @@ Note that
 - Some terminal emulators only distinguish between bold and bright colors via a default-off switch.
 
 Please consult the manual of your terminal emulator as well as the [Wikipedia article](https://en.wikipedia.org/wiki/ANSI_escape_code) on ANSI escape sequences.
+
+#### Windows support
+
+By default colors are disabled on Windows because cmd doesn't understand POSIX color sequences. However,
+
+- option `--colors` enables colors
+- environment variable `BUKU_COLORS`, if set, enables colors
+- `buku` can detect ConEmu and show color codes
