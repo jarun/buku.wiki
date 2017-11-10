@@ -1,4 +1,3 @@
-* Update user agent string in `buku.py`, if applicable
 * Update `__version__` in `buku.py`
 * Update date and version in `buku.1`
 * Review commit history since last release and update `CHANGELOG`
