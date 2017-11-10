@@ -77,6 +77,8 @@ Once exported, import the html file in your browser.
 
 Many web-based bookmark management services understand Mozilla's standard bookmarks HTML format. You can sync your `buku` database with these services using the `--import` and `--export` options above.
 
+[Pinku](https://github.com/mosegontar/pinku) is a utility to import bookmarks from Pinboard to Buku.
+
 If the service you are using doesn't understand it, probably send a request to the technical team to support the format.
 
 ### Set the preferred editor
