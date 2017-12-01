@@ -4,6 +4,7 @@ Alternatively, tests can be run using [detox](https://pypi.python.org/pypi/detox
         $ pip install tox detox
 
 Run all of the tests with:
+
         $ tox
 
 Run all of the tests in parallel with detox:
