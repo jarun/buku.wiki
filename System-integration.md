@@ -71,7 +71,9 @@ To export all bookmarks, run:
 To export specific tags, run:
 
     $ buku --export path_to_bookmarks.html --tag tag 1, tag 2
-Once exported, import the html file in your browser.
+Once exported, import the html file in your browser. For Firefox, the workflow is:
+
+ <kbd>Ctrl-Shift-O</kbd> -> _Import and Backup_ -> _Import Bookmarks from HTML..._
 
 ### Sync bookmarks with a web service
 
