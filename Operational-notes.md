@@ -45,7 +45,7 @@
 - Auto-import looks in the default installation path and default user profile.
 - URLs starting with `place:`, `file://` and `apt:` are ignored during import.
 - Folder names are automatically imported as tags if `--tacit` is used.
-- An auto-generated tag in the format *YYYYMonDD* is added if `--tacit` is not used in html or markdown import.
+- An auto-generated tag in the format 'YYYYMonDD' is added if `--tacit` is not used in html or markdown import.
 
 #### Encryption
 
