@@ -1,44 +1,64 @@
+#### General
+
 - The database file is stored in:
-  - **$XDG_DATA_HOME/buku/bookmarks.db**, if XDG_DATA_HOME is defined (first preference) or
-  - **$HOME/.local/share/buku/bookmarks.db**, if HOME is defined (second preference) or
-  - **%APPDATA%\buku\bookmarks.db**, if you are on Windows or
-  - **the current directory**.
+  - `$XDG_DATA_HOME/buku/bookmarks.db`, if `XDG_DATA_HOME` is defined (first preference) or
+  - `$HOME/.local/share/buku/bookmarks.db`, if `HOME` is defined (second preference) or
+  - `%APPDATA%\buku\bookmarks.db` on Windows or
+  - the current directory.
 - If the URL contains characters like `;`, `&` or brackets they may be interpreted specially by the shell. To avoid it, add the URL within single or double quotes (`'`/`"`).
 - URLs are unique in DB. The same URL cannot be added twice.
 - Bookmarks with immutable titles are listed with `(L)` after the title.
-- **Tags**:
-  - Comma (`,`) is the tag delimiter in DB. A tag cannot have comma(s) in it. Tags are filtered (for unique tags) and sorted. Tags are stored in lower case and can be replaced, appended or deleted.
-  - Folder names are converted to all-lowercase tags during bookmarks html import.
-  - Releases prior to v2.7 support both capital and lower cases in tags. From v2.7 all tags are stored in lowercase. An undocumented option `--fixtags` is introduced to modify the older tags. It also fixes another issue where the same tag appears multiple times in the tagset of a record. Run `buku --fixtags` once.
-  - Tags can be edited from the prompt very easily using `>>` (append), `>` (overwrite) and `<<` (remove) symbols. The LHS of the operands denotes the indices and ranges of tags to apply (as listed by --tag or key `t` at prompt) and the RHS denotes the actual DB indices and ranges of the bookmarks to apply the change to.
-- **Update** operation:
-  - If --title, --tag or --comment is passed without argument, clear the corresponding field from DB.
-  - If --url is passed (and --title is omitted), update the title from web using the URL.
-  - If indices are passed without any other options (--url, --title, --tag, --comment and --immutable), read the URLs from DB and update titles from web. Bookmarks marked immutable are skipped.
-  - Can update bookmarks matching a search, when combined with any of the search options and no arguments to update are passed.
-- **Delete** operation:
-  - When a record is deleted, the last record is moved to the index.
-  - Delete doesn't work with range and indices provided together as arguments. It's an intentional decision to avoid extra sorting, in-range checks and to keep the auto-DB compaction functionality intact. On the same lines, indices are deleted in descending order.
-  - Can delete bookmarks matching a search, when combined with any of the search options and no arguments to delete are passed.
-- **Search** works in mysterious ways:
-  - Case-insensitive.
-  - Matches words in URL, title and tags.
-  - --sany : match any of the keywords in URL, title or tags. Default search option.
-  - --sall : match all the keywords in URL, title or tags.
-  - --deep : match **substrings** (`match` matches `rematched`) in URL, title and tags.
-  - --sreg : match a regular expression (ignores --deep).
-  - --stag : search bookmarks by tags, or list all tags alphabetically with usage count (if no arguments). Delimit the list of tags in the query with `,` to search for bookmarks that match ANY of the listed tags. Delimit tags with `+` to search for bookmarks that match ALL of the listed tags. Note that `,` and `+` cannot be used together in the same search. Exclude bookmarks matching certain tags from the results by using ` - ` followed by the tags. Note that the ` - ` operator and the ` + ` delimiter must be space separated: ` - ` instead of `-` and ` + ` instead of `+`. This is to distinguish them from hyphenated tags (e.g., `some-tag-name`) and tags with '+'s (e.g., `some+tag+name`).
-  - Search results are indexed serially. This index is different from actual database index of a bookmark record which is shown within `[]` after the title.
-- **Import**:
-  - Auto-import looks in the default installation path and default user profile.
-  - URLs starting with `place:`, `file://` and `apt:` are ignored during import.
-  - Folder names are automatically imported as tags if --tacit is used.
-  - An auto-generated tag in the format 'YYYYMonDD' is added if --tacit is not used in html or markdown import.
-- **Encryption** is optional and manual. AES256 algorithm is used. To use encryption, the database file should be unlocked (-k) before using `buku` and locked (-l) afterwards. Between these 2 operations, the database file lies unencrypted on the disk, and NOT in memory. Also, note that the database file is *unencrypted on creation*.
-- **Editor** support:
-  - A single bookmark can be edited before adding. The editor can be set using the environment variable *EDITOR* or by explicitly specifying the editor. The latter takes preference. If -a is used along with -w, the details are populated in the editor template.
-  - In case of edit and update (a single bookmark), the existing record details are fetched from DB and populated in the editor template. The environment variable EDITOR must be set Note that -u works independently of -w.
-  - All lines beginning with "#" will be stripped. Then line 1 will be treated as the URL, line 2 will be the title, line 3 will be comma separated tags, and the rest of the lines will be parsed as descriptions.
-- **Proxy** support: environment variable *https_proxy*, if defined, is used to tunnel data for both http and https connections. The supported format is:
+
+#### Tags
+
+- Comma (`,`) is the tag delimiter in DB. A tag cannot have comma(s) in it. Tags are filtered (for unique tags) and sorted. Tags are stored in lower case and can be replaced, appended or deleted.
+- Folder names are converted to all-lowercase tags during bookmarks html import.
+- Releases prior to v2.7 support both capital and lower cases in tags. From v2.7 all tags are stored in lowercase. An undocumented option `--fixtags` is introduced to modify the older tags. It also fixes another issue where the same tag appears multiple times in the tagset of a record. Run `buku --fixtags` once.
+- Tags can be edited from the prompt very easily using `>>` (append), `>` (overwrite) and `<<` (remove) symbols. The LHS of the operands denotes the indices and ranges of tags to apply (as listed by `--stag` or key `t` at prompt) and the RHS denotes the actual DB indices and ranges of the bookmarks to apply the change to.
+
+#### Update
+
+- If `--title`, `--tag` or `--comment` is passed without argument, clear the corresponding field from DB.
+- If `--url` is passed (and `--title` is omitted), update the title from web using the URL.
+- If indices are passed without any other options (`--url`, `--title`, `--tag`, `--comment` and `--immutable`), read the URLs from DB and update titles from web. Bookmarks marked immutable are skipped.
+- Can update bookmarks matching a search, when combined with any of the search options and no arguments to update are passed.
+
+#### Delete
+
+- When a record is deleted, the last record is moved to the index.
+- Delete doesn't work with range and indices provided together as arguments. It's an intentional decision to avoid extra sorting, in-range checks and to keep the auto-DB compaction functionality intact. On the same lines, indices are deleted in descending order.
+- Can delete bookmarks matching a search, when combined with any of the search options and no arguments to delete are passed.
+
+#### Search
+
+- Case-insensitive.
+- Matches words in URL, title and tags.
+- `--sany` : match any of the keywords in URL, title or tags. Default search option.
+- `--sall` : match all the keywords in URL, title or tags.
+- `--deep` : match *substrings* (`match` matches `rematched`) in URL, title and tags.
+- `--sreg` : match a regular expression (ignores `--deep`).
+- `--stag` : search bookmarks by tags, or list all tags alphabetically with usage count (if no arguments). Delimit the list of tags in the query with `,` to search for bookmarks that match ANY of the listed tags. Delimit tags with `+` to search for bookmarks that match ALL of the listed tags. Note that `,` and `+` cannot be used together in the same search. Exclude bookmarks matching certain tags from the results by using ` - ` followed by the tags. Note that the ` - ` operator and the ` + ` delimiter must be space separated: ` - ` instead of `-` and ` + ` instead of `+`. This is to distinguish them from hyphenated tags (e.g., `some-tag-name`) and tags with '+'s (e.g., `some+tag+name`).
+- Search results are indexed serially. This index is different from actual database index of a bookmark record which is shown within `[]` after the title.
+
+#### Import
+
+- Auto-import looks in the default installation path and default user profile.
+- URLs starting with `place:`, `file://` and `apt:` are ignored during import.
+- Folder names are automatically imported as tags if `--tacit` is used.
+- An auto-generated tag in the format 'YYYYMonDD' is added if `--tacit` is not used in html or markdown import.
+
+#### Encryption
+
+- Optional and manual. AES256 algorithm is used. To use encryption, the database file should be unlocked (`-k`) before using `buku` and locked (`-l`) afterwards. Between these 2 operations, the database file lies unencrypted on the disk, and NOT in memory. Also, note that the database file is *unencrypted on creation*.
+
+#### Editor
+
+- A single bookmark can be edited before adding. The editor can be set using the environment variable *EDITOR* or by explicitly specifying the editor. The latter takes preference. If `-a` is used along with `-w`, the details are populated in the editor template.
+- In case of edit and update (a single bookmark), the existing record details are fetched from DB and populated in the editor template. The environment variable EDITOR must be set Note that `-u` works independently of `-w`.
+- All lines beginning with "#" will be stripped. Then line 1 will be treated as the URL, line 2 will be the title, line 3 will be comma separated tags, and the rest of the lines will be parsed as descriptions.
+
+#### Proxy
+
+- Environment variable *https_proxy*, if defined, is used to tunnel data for both http and https connections. The supported format is:
 
       http[s]://[username:password@]proxyhost:proxyport/
