@@ -45,7 +45,7 @@
 - Auto-import looks in the default installation path and default user profile.
 - URLs starting with `place:`, `file://` and `apt:` are ignored during import.
 - Folder names are automatically imported as tags if `--tacit` is used.
-- An auto-generated tag in the format 'YYYYMonDD' is added if `--tacit` is not used in html or markdown import.
+- An auto-generated tag in the format *YYYYMonDD* is added if `--tacit` is not used in html or markdown import.
 
 #### Encryption
 
@@ -53,7 +53,7 @@
 
 #### Editor
 
-- A single bookmark can be edited before adding. The editor can be set using the environment variable *EDITOR* or by explicitly specifying the editor. The latter takes preference. If `-a` is used along with `-w`, the details are populated in the editor template.
+- A single bookmark can be edited before adding. The editor can be set using the environment variable `EDITOR` or by explicitly specifying the editor. The latter takes preference. If `-a` is used along with `-w`, the details are populated in the editor template.
 - In case of edit and update (a single bookmark), the existing record details are fetched from DB and populated in the editor template. The environment variable EDITOR must be set Note that `-u` works independently of `-w`.
 - All lines beginning with "#" will be stripped. Then line 1 will be treated as the URL, line 2 will be the title, line 3 will be comma separated tags, and the rest of the lines will be parsed as descriptions.
 
