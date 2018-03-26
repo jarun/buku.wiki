@@ -43,7 +43,7 @@
 - Order of search results
   - Results for _any_ keyword matches are ordered by the number of keyword matches - results matching more keywords (*match score*) will appear earlier in the list. Results having the same number of matches will be ranked by their record `id`. This applies to search queries that are looking to match _any_ of a given set of keywords (using the `-s` option or by delimiting keywords with `,` when using `--stag`).
   - Queries that look to match _all_ keywords will return records ordered by their `id`, since each record will have the same *match score*.
-  - Regardless of the search logic used, if only one keyword is supplied, results will be ordered by `id`, since all matching records will have the same *match score*.
+  - Regardless of the search logic used, if only one keyword is searched, results will be ordered by DB index, since all matching records will have the same *match score*.
 
 #### Import
 
