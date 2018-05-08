@@ -12,7 +12,7 @@
 #### Tags
 
 - Comma (`,`) is the tag delimiter in DB. A tag cannot have comma(s) in it. Tags are filtered (for unique tags) and sorted. Tags are stored in lower case and can be replaced, appended or deleted.
-- Folder names are converted to all-lowercase tags during bookmarks html import.
+- Folder and subfolder names are converted to all-lowercase tags during bookmarks html import.
 - Releases prior to v2.7 support both capital and lower cases in tags. From v2.7 all tags are stored in lowercase. An undocumented option `--fixtags` is introduced to modify the older tags. It also fixes another issue where the same tag appears multiple times in the tagset of a record. Run `buku --fixtags` once.
 - Tags can be edited from the prompt very easily using `>>` (append), `>` (overwrite) and `<<` (remove) symbols. The LHS of the operands denotes the indices and ranges of tags to apply (as listed by `--stag` or key `t` at prompt) and the RHS denotes the actual DB indices and ranges of the bookmarks to apply the change to.
 
