@@ -19,8 +19,8 @@
 #### Update
 
 - If `--title`, `--tag` or `--comment` is passed without argument, clear the corresponding field from DB.
-- If `--url` is passed (and `--title` is omitted), update the title from web using the URL.
-- If indices are passed without any other options (`--url`, `--title`, `--tag`, `--comment` and `--immutable`), read the URLs from DB and update titles from web. Bookmarks marked immutable are skipped.
+- If `--url` is passed (and `--title` is omitted), update the title from web using the URL. Description is updated (if `--comment` is omitted) and tags are appended to (if `--tag` is omitted).
+- If indices are passed without any other options (`--url`, `--title`, `--tag`, `--comment` and `--immutable`), read the URLs from DB and update titles, description and append tags from web. Bookmarks marked immutable are skipped.
 - Can update bookmarks matching a search, when combined with any of the search options and no arguments to update are passed.
 
 #### Delete
