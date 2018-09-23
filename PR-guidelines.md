@@ -2,11 +2,12 @@
 - Description
   - Please provide an elaborate description of the problem you are trying to solve.
 - Design notes
-  - If this is a new feature, please provide design notes on the change which the next developer looking at the code might want to know upfront.
+  - If this is a new feature, please provide design notes on the change which the next developer looking at the code might need to know.
 - Side effects
   - Are you aware of any OS-specific deviations, side effects, unhandled scenarios etc.? Let us know.
 - Test cases
   - Which scenarios have you tested already? A list of commands are welcome.
+  - You can use [genbm.sh](https://github.com/jarun/Buku/blob/master/tests/genbm.sh) to automate bookmark generation for tests.
 
 #### Program help
 This is more important than your design or code! Users check this first.
