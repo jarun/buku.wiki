@@ -101,6 +101,6 @@ Some GUI editors may need to be opened in blocking mode. See issue [#210](https:
     mv ~/.local/share/buku/bookmarks.db ~/Dropbox/Public/bookmarks.db
     ln -s ~/Dropbox/Public/bookmarks.db ~/.local/share/buku/bookmarks.db
 
-If you prefer to run it manually from time to time:
+If you prefer to sync manually from time to time instead of creating a symlink:
 
     buku -e ~/Dropbox/Public/bookmarks.db
