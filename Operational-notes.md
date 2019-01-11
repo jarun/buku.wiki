@@ -5,7 +5,7 @@
   - `$HOME/.local/share/buku/bookmarks.db`, if `HOME` is defined (second preference) or
   - `%APPDATA%\buku\bookmarks.db` on Windows or
   - the current directory.
-- If the URL contains characters like `;`, `&` or brackets they may be interpreted specially by the shell. To avoid it, add the URL within single or double quotes (`'`/`"`).
+- If the URL contains characters like `;`, `&` or brackets, they may be interpreted specially by the shell. To prevent this, place the URL within single or double quotes (`'`/`"`).
 - URLs are unique in DB. The same URL cannot be added twice.
 - Bookmarks with immutable titles are listed with `(L)` after the title.
 
@@ -14,12 +14,12 @@
 - Comma (`,`) is the tag delimiter in DB. A tag cannot have comma(s) in it. Tags are filtered (for unique tags) and sorted. Tags are stored in lower case and can be replaced, appended or deleted.
 - Page keywords having a word to comma ratio > 3 are appended to description rather than tags (refer to issue #300).
 - Parent folder (and subfolder) names are converted to all-lowercase tags during bookmarks html import.
-- Releases prior to v2.7 support both capital and lower cases in tags. From v2.7 all tags are stored in lowercase. An undocumented option `--fixtags` is introduced to modify the older tags. It also fixes another issue where the same tag appears multiple times in the tagset of a record. Run `buku --fixtags` once.
-- Tags can be edited from the prompt very easily using `>>` (append), `>` (overwrite) and `<<` (remove) symbols. The LHS of the operands denotes the indices and ranges of tags to apply (as listed by `--stag` or key `t` at prompt) and the RHS denotes the actual DB indices and ranges of the bookmarks to apply the change to.
+- Releases prior to v2.7 support both uppercase and lowercase characters in tags. From v2.7 on, all tags are stored in lowercase. An undocumented option `--fixtags` is introduced to modify the older tags. It also fixes another issue where the same tag appears multiple times in the tagset of a record. Run `buku --fixtags` once.
+- Tags can be edited from the prompt very easily using `>>` (append), `>` (overwrite) and `<<` (remove) symbols. The left-hand side of the operands denotes the indices and ranges of tags to apply (as listed by `--stag` or key `t` at prompt) and the right-hand side denotes the actual DB indices and ranges of the bookmarks to apply the change to.
 
 #### Update
 
-- If `--title`, `--tag` or `--comment` is passed without argument, clear the corresponding field from DB.
+- If `--title`, `--tag` or `--comment` is passed without an argument, clear the corresponding field from DB.
 - If `--url` is passed (and `--title` is omitted), update the title from web using the URL. Description is updated (if `--comment` is omitted) and tags are appended to (if `--tag` is omitted).
 - If indices are passed without any other options (`--url`, `--title`, `--tag`, `--comment` and `--immutable`), read the URLs from DB and update titles, description and append tags from web. Bookmarks marked immutable are skipped.
 - Can update bookmarks matching a search, when combined with any of the search options and no arguments to update are passed.
@@ -56,7 +56,7 @@
 
 #### Encryption
 
-- Optional and manual. AES256 algorithm is used. To use encryption, the database file should be unlocked (`-k`) before using `buku` and locked (`-l`) afterwards. Between these 2 operations, the database file lies unencrypted on the disk, and NOT in memory. Also, note that the database file is *unencrypted on creation*.
+- Optional and manual. AES256 algorithm is used. To use encryption, the database file should be unlocked (`-k`) before using `buku` and locked (`-l`) afterwards. Between these 2 operations, the database file lies unencrypted on the disk, and **not** in memory. Also, note that the database file is *unencrypted on creation*.
 
 #### Editor
 
@@ -66,6 +66,8 @@
 
 #### Proxy
 
-- Environment variable *https_proxy*, if defined, is used to tunnel data for both http and https connections. The supported format is:
+- Environment variable `https_proxy`, if defined, is used to tunnel data for both HTTP and HTTPS connections. The supported format is:
 
-      http[s]://[username:password@]proxyhost:proxyport/
+```text
+http[s]://[username:password@]proxyhost:proxyport/
+```
