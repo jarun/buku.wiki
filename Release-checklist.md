@@ -1,4 +1,4 @@
-* Update `__version__` in `buku.py`
+* Update `__version__` in `buku`
 * Update date and version in `buku.1`
 * Review commit history since last release and update `CHANGELOG`
 * Make sure help text in `README.md` is up-to-date
