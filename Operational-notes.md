@@ -12,8 +12,8 @@
 #### Tags
 
 - Comma (`,`) is the tag delimiter in DB. A tag cannot have comma(s) in it. Tags are filtered (for unique tags) and sorted. Tags are stored in lower case and can be replaced, appended or deleted.
-- Page keywords having a word to comma ratio > 3 are appended to description rather than tags (refer to issue #300).
-- Parent folder (and subfolder) names are converted to all-lowercase tags during bookmarks html import.
+- Page keywords having a word to comma ratio > 3 are appended to description rather than tags (refer to [issue #300](https://github.com/jarun/Buku/issues/300)).
+- Parent folder (and subfolder) names are converted to all-lowercase tags during bookmarks HTML import.
 - Releases prior to v2.7 support both uppercase and lowercase characters in tags. From v2.7 on, all tags are stored in lowercase. An undocumented option `--fixtags` is introduced to modify the older tags. It also fixes another issue where the same tag appears multiple times in the tagset of a record. Run `buku --fixtags` once.
 - Tags can be edited from the prompt very easily using `>>` (append), `>` (overwrite) and `<<` (remove) symbols. The left-hand side of the operands denotes the indices and ranges of tags to apply (as listed by `--stag` or key `t` at prompt) and the right-hand side denotes the actual DB indices and ranges of the bookmarks to apply the change to.
 
@@ -32,7 +32,7 @@
 
 #### Search
 
-- Case-insensitive.
+- Case insensitive.
 - Matches words in URL, title and tags.
 - `--sany` : match any of the keywords in URL, title or tags. Default search option.
 - `--sall` : match all the keywords in URL, title or tags.
@@ -42,7 +42,7 @@
 - Search for keywords along with tag filtering is possible. Two searches are issued (one for keywords and another for tags) and the intersection of the 2 sets is returned as the resultset.
 - Search results are indexed incrementally. This index is different from actual database index of a bookmark record which is shown within `[]` after the title.
 - Order of search results
-  - Results for _any_ keyword matches are ordered by the number of keyword matches - results matching more keywords (*match score*) will appear earlier in the list. Results having the same number of matches will be ranked by their record DB index. This applies to search queries that are looking to match _any_ of a given set of keywords (using the `-s` option or by delimiting keywords with `,` when using `--stag`).
+  - Results for _any_ keyword matches are ordered by the number of keyword matches — results matching more keywords (*match score*) will appear earlier in the list. Results having the same number of matches will be ranked by their record DB index. This applies to search queries that are looking to match _any_ of a given set of keywords (using the `-s` option or by delimiting keywords with `,` when using `--stag`).
   - Queries that look to match _all_ keywords will return records ordered by their DB index, since each record will have the same *match score*.
   - Regardless of the search logic used, if only one keyword is searched, results will be ordered by DB index, since all matching records will have the same *match score*.
 
@@ -52,11 +52,11 @@
 - URLs starting with `place:`, `file://` and `apt:` are ignored during import.
 - Folder names are automatically imported as tags if `--tacit` is used.
 - Tags are merged even if bookmark URL exists when `--tacit` is used.
-- An auto-generated tag in the format 'YYYYMonDD' is added if `--tacit` is not used in html, json, markdown or orgfile import.
+- An auto-generated tag in the format 'YYYYMonDD' is added if `--tacit` is not used in HTML, JSON, Markdown or Orgfile import.
 
 #### Encryption
 
-- Optional and manual. AES256 algorithm is used. To use encryption, the database file should be unlocked (`-k`) before using `buku` and locked (`-l`) afterwards. Between these 2 operations, the database file lies unencrypted on the disk, and **not** in memory. Also, note that the database file is *unencrypted on creation*.
+- Optional and manual. AES-256 algorithm is used. To use encryption, the database file should be unlocked (`-k`) before using `buku` and locked (`-l`) afterwards. Between these 2 operations, the database file lies unencrypted on the disk, and **not** in memory. Also, note that the database file is *unencrypted on creation*.
 
 #### Editor
 
