@@ -1,4 +1,4 @@
-`buku` is developed as a powerful python library for bookmark management. All functionality are available through carefully designed APIs. `main()` is a good usage example. It's also possible to use a custom database file in multi-user scenarios. Check out the documentation for the following APIs which accept an optional argument as database file:
+`buku` is developed as a powerful python library for bookmark management. All functionality are available through carefully designed APIs. `main()` is a good usage example. It's also possible to use a custom database file in multi-user scenarios. Check out the documentation for the following APIs which accept an optional argument as database 
 
     BukuDb.initdb(dbfile=None)
     BukuCrypt.encrypt_file(iterations, dbfile=None)
@@ -17,6 +17,7 @@ bdb = buku.BukuDb()
 recs = bdb.get_rec_all()
 recs[0]
 # output: (1, 'example.com', 'example', 'tag1,tag2', 'page description', 0)
+# Note: if record don't have tags, it will return ',' (comma character)
 # Records have following structure:
 # - id,
 # - url,
