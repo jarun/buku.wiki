@@ -1,15 +1,14 @@
 We use [tox](http://readthedocs.org/docs/tox/) to manage virtualenvs and run tests.
-Alternatively, tests can be run using [detox](https://pypi.python.org/pypi/detox/) which allows for running tests in parallel
 
-        $ pip install tox detox
+        $ pip install tox
 
 Run all of the tests with:
 
         $ tox
 
-Run all of the tests in parallel with detox:
+Run all of the tests in parallel with the `-p` option:
 
-        $ detox
+        $ tox -p=all
 
 If you running into this error check you buku setting.
 
