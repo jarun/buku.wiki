@@ -9,7 +9,7 @@ This is the intended behaviour as the primary reason behind supporting piped inp
 
     echo $1 | buku -a
 
-# Fuzzy search
+## Fuzzy search
 [fzf](https://github.com/junegunn/fzf) can be used for as you type searching and opening of bookmarks. Multilple bookmarks can be selected with tab (enter to open). Install fzf and place this function in `~/.bashrc`
 ```sh
 fb() {
