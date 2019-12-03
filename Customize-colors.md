@@ -1,4 +1,4 @@
-`buku` allows you to customize the color scheme via a five-letter string, reminiscent of BSD `LSCOLORS`. The six letters represent the colors of
+`buku` allows you to customize the color scheme via a five-letter string, reminiscent of BSD `LSCOLORS`. The five letters represent the colors of
 
 - index
 - title
