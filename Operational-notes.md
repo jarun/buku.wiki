@@ -52,7 +52,6 @@
 - URLs starting with `place:`, `file://` and `apt:` are ignored during import.
 - Folder names are automatically imported as tags if `--tacit` is used.
 - Tags are merged even if bookmark URL exists when `--tacit` is used.
-- An auto-generated tag in the format 'YYYYMonDD' is added if `--tacit` is not used in HTML, JSON, Markdown or Orgfile import.
 
 #### Encryption
 
