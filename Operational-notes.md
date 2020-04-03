@@ -8,7 +8,6 @@
 - If the URL contains characters like `;`, `&` or brackets, they may be interpreted specially by the shell. To prevent this, place the URL within single or double quotes (`'`/`"`).
 - URLs are unique in DB. The same URL cannot be added twice.
 - Bookmarks with immutable titles are listed with `(L)` after the title.
-- The option `--db` (to specify an alternative database file location) should be used by downstream apps only. Manual usage is prone to issues arising from human error.
 
 #### Tags
 
@@ -71,3 +70,7 @@
 ```text
 http[s]://[username:password@]proxyhost:proxyport/
 ```
+
+#### Alternative DB file
+
+- The option `--db` (to specify an alternative database file location) is app-only. Manual usage is prone to issues arising from human error.
