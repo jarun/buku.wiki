@@ -10,11 +10,11 @@ pkg install pip
 Build dependencies (you may receive [various build errors](https://github.com/jarun/Buku/issues/395) if you don't install these manually):
 
 ```shell
-pkg install libcrypt-dev
-pkg install libffi-dev
+pkg install libcrypt
+pkg install libffi
 pkg install clang
-pkg install python-dev
-pkg install openssl-dev
+pkg install python
+pkg install openssl
 ```
 
 Finally, run the following, which should install any remaining dependencies together with Buku itself:
