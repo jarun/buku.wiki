@@ -1,39 +1,34 @@
-`buku` is developed as a powerful python library for bookmark management. All functionality are available through carefully designed APIs. `main()` is a good usage example. It's also possible to use a custom database file in multi-user scenarios. Check out the documentation for the following APIs which accept an optional argument as database 
-
-    BukuDb.initdb(dbfile=None)
-    BukuCrypt.encrypt_file(iterations, dbfile=None)
-    BukuCrypt.decrypt_file(iterations, dbfile=None)
-NOTE: This flexibility is not exposed in the program.
-
-The [api](https://github.com/jarun/Buku/tree/master/api) directory has several example wrapper web APIs, not necessarily updated. Feel free to update if you need them.
-
-An example to print the http status code of urls saved in `buku` goes below. To run, install [grequests](https://github.com/kennethreitz/grequests).
+`buku` is developed as a powerful python library for bookmark management. All functionality are available through carefully designed APIs. `main()` is a good usage example. It's also possible to use a custom database file in multi-user scenarios. Check out the documentation for the following APIs which accept an optional argument as database.
 
 ```python
-import buku
-import grequests
-
-bdb = buku.BukuDb()
-recs = bdb.get_rec_all()
-recs[0]
-# output: (1, 'example.com', 'example', 'tag1,tag2', 'page description', 0)
-# Note: if record don't have tags, it will return ',' (comma character)
-# Records have following structure:
-# - id,
-# - url,
-# - metadata,
-# - tags,
-# - description,
-# - flags
-urls = [x[1] for x in recs]
-rs = (grequests.get(u) for u in urls)
-gr_results = grequests.map(rs)
-for resp, url in zip(gr_results, urls):
-  stat_code = None if resp.status_code is None else resp.status_code
-  print('{}: {}'.format(stat_code, url))
-# output
-# 200: http://example.com
-# None: http://website1.com/
-# 200: http://website2.com/
-# ...
+>>> import buku
+>>> buku.BukuDb.initdb(dbfile=None)
+>>> buku.BukuCrypt.encrypt_file(iterations, dbfile=None)
+>>> buku.BukuCrypt.decrypt_file(iterations, dbfile=None)
 ```
+
+NOTE: This flexibility is not exposed in the program.
+
+An example to use buku as library
+
+```python
+>>> import buku
+>>> buku.__version__
+'4.4'
+>>> bdb = buku.BukuDb(dbfile='temp.db')
+>>> bdb.get_rec_all()
+[]
+>>> bdb.add_rec(url='https://example.com', title_in='example title', tags_in='tag1', desc='example desc')
+1
+>>> bdb.get_rec_all()
+[(1, 'https://example.com', 'example title', ',tag1,', 'example desc', 0)]
+>>> # id, url, title, tags, description, flags
+>>> bdb.add_rec(url='https://example.com/1.jpg')
+1
+>>> bdb.get_rec_all()
+[(1, 'https://example.com', 'example title', ',tag1,', 'example desc', 0),
+ (2, 'https://example.com/1.jpg', None, ',', '', 0)]
+>>> # Note: if record don't have tags, it will return ',' (comma character)
+```
+
+The [bukuserver](https://github.com/jarun/buku/tree/master/bukuserver) has several wrapper web APIs. Feel free to update if you need them.
