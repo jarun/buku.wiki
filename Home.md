@@ -8,6 +8,6 @@
 ```
 
 
-This is the place to find internal details on how Buku works, GUI integration, how to use it as a library, how to run automated tests locally and much more...
+This is the place to find internal details on how Buku works, GUI integration, how to use it as a library, how to run automated tests locally and much more... Buku v1.0 was released on 10 Nov 2015.
 
 Have fun!!! :)
