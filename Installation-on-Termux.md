@@ -15,6 +15,7 @@ pkg install libffi
 pkg install clang
 pkg install python
 pkg install openssl
+pkg install rust
 ```
 
 Finally, run the following, which should install any remaining dependencies together with Buku itself:
