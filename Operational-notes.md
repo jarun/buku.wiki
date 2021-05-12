@@ -74,4 +74,4 @@ http[s]://[username:password@]proxyhost:proxyport/
 #### Alternative DB file
 
 - The option `--db` (to specify an alternative database file location) is app-only. Manual usage is prone to issues arising from human error. If you still want to use this option, it may be a good idea to have your own aliases.
-- Note that this option is useful if you want to store the db file in cloud synced location. Another mechanism could be to have the db file synced and create a symlink to it as `~/.local/share/buku/bookmarks.db`.
+- Note that this option is useful if you want to store the db file in cloud synced location. Another mechanism could be to have the db file synced and create a symlink to it at `~/.local/share/buku/bookmarks.db`.
