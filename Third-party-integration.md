@@ -24,3 +24,11 @@ fb() {
     done
 }
 ```
+
+## cmder integration (Windows)
+
+cmder creates `HOME`  variable  in  [`init.bat`](https://github.com/cmderdev/cmder/blob/36f4ce0e3c664b23c3652f180b29e9238860b203/vendor/init.bat#L401-L403) when it starts.
+
+`buku` sets its database path according to existence of `HOME` variable, which is not defined by default on Windows. For using related projects like [bukubrow](https://github.com/samhh/bukubrow-webext#bukubrow), [bukubrow-host](https://github.com/SamHH/bukubrow-host#bukubrow-host) the bookmark database should be in the standard path, which rely on [non-presence of HOME variable in windows](https://github.com/jarun/buku/blob/5b171fc9b33d14f575ac427c6674bc2f3cc4df93/buku#L401-L427).
+
+For using `buku` it's required to `set HOME=` in `%cmder_root%/config/user_profile.cmd` as was suggested by [cmder developers](https://github.com/cmderdev/cmder/issues/2555#issuecomment-855332219).
