@@ -49,7 +49,7 @@
 #### Import
 
 - Auto-import looks in the default installation path and default user profile.
-- URLs starting with `place:`, `file://`, `apt:` and `about:` are ignored during import.
+- URLs starting with `place:`, `file://`, `chrome://`, `apt:` and `about:` are ignored during import.
 - Folder names are automatically imported as tags if `--tacit` is used.
 - Tags are merged even if bookmark URL exists when `--tacit` is used.
 
