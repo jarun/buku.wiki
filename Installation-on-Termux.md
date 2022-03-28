@@ -1,4 +1,4 @@
-# Install Buku on [Termux](https://bit.ly/3tJfHkn)
+# Install Buku on [Termux](https://termux.com/)
 ## Main buku package installation
 First, you must have around 1GB of storage space for build dependencies. 
 Next steps will set you up with working Python environment, the package manager `pip`, and several build dependencies.
