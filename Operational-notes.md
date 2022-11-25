@@ -52,7 +52,7 @@
 - URLs starting with `place:`, `file://`, `chrome://`, `apt:` and `about:` are ignored during import.
 - Folder names are automatically imported as tags if `--tacit` is used.
 - Tags are merged even if bookmark URL exists when `--tacit` is used.
-- JSON files to be imported should be exported from browser. Export to JSON is not supported.
+- JSON files exported from browser can be imported. Export to JSON is not supported.
 
 #### Encryption
 
