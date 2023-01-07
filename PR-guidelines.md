@@ -36,7 +36,7 @@ This is more important than your design or code! Users check this first.
 - If possible, squash everything to a single commit.
 
 #### Testing bukuserver
-Test case on bukuserver (first version can be found here [#647](https://github.com/jarun/buku/pull/647))
+This temporary manual test case on bukuserver (first version can be found here [#647](https://github.com/jarun/buku/pull/647))
 
 - bookmarklet
   - test new url
@@ -45,6 +45,11 @@ Test case on bukuserver (first version can be found here [#647](https://github.c
       - no fetch
     - test with selected text
   - test url already in db
+  - button
+    - save
+    - save and add another
+    - save and continue editing
+    - cancel
 - bookmark
   - create
     - url only
@@ -68,5 +73,3 @@ Test case on bukuserver (first version can be found here [#647](https://github.c
     - netloc
     - tag
     - title
-- site
-  - open other bukuserver page on new tab ([#658](https://github.com/jarun/buku/issues/658))
