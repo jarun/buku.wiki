@@ -36,7 +36,7 @@ This is more important than your design or code! Users check this first.
 - If possible, squash everything to a single commit.
 
 #### Testing bukuserver
-Test case on bukuserver
+Test case on bukuserver (first version can be found here [#647](https://github.com/jarun/buku/pull/647))
 
 - bookmarklet
   - test new url
