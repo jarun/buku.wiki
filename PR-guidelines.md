@@ -34,3 +34,39 @@ This is more important than your design or code! Users check this first.
 - Add new API documentation, reasonable code comments.
 - If possible, add test cases for your new API under `tests/`. We are Travis integrated.
 - If possible, squash everything to a single commit.
+
+#### Testing bukuserver
+Test case on bukuserver
+
+- bookmarklet
+  - test new url
+    - test without any input
+      - fetch
+      - no fetch
+    - test with selected text
+  - test url already in db
+- bookmark
+  - create
+    - url only
+    - fetch
+    - no fetch
+    - description
+    - title
+    - tag
+  - delete
+  - update
+    - any
+    - change url to another existing url
+  - filter
+  - open bookmark url on new tab
+- tag
+  - update
+  - delete
+  - filter
+- statistic
+  - filter
+    - netloc
+    - tag
+    - title
+- site
+  - open bukuserver page on new tab ([#659](https://github.com/jarun/buku/pull/659))
