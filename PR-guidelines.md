@@ -58,6 +58,11 @@ This temporary manual test case on bukuserver (first version can be found here [
     - description
     - title
     - tag
+    - button
+      - save
+      - save and add another
+      - save and continue editing
+      - cancel
   - delete
   - update
     - any
