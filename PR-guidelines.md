@@ -69,4 +69,4 @@ Test case on bukuserver
     - tag
     - title
 - site
-  - open bukuserver page on new tab ([#659](https://github.com/jarun/buku/pull/659))
+  - open other bukuserver page on new tab ([#658](https://github.com/jarun/buku/issues/658))
