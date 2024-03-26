@@ -48,6 +48,7 @@ Note that
 - Bright colors (implemented as `\x1b[90m`–`\x1b[97m`) may not be available in all color-capable terminal emulators;
 - Some terminal emulators draw bold text in bright colors instead;
 - Some terminal emulators only distinguish between bold and bright colors via a default-off switch.
+- The environment variable `NO_COLOR` is supported (Ref.: https://no-color.org/).
 
 Please consult the manual of your terminal emulator as well as the [Wikipedia article](https://en.wikipedia.org/wiki/ANSI_escape_code) on ANSI escape sequences.
 
