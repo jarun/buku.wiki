@@ -77,5 +77,7 @@ http[s]://[username:password@]proxyhost:proxyport/
 
 - The option `--db` (to specify an alternative database file location) is app-only. Manual usage is prone to issues arising from human error. If you still want to use this option, it may be a good idea to have your own aliases.
 - Note that this option is useful if you want to store the db file in cloud synced location. Another mechanism could be to have the db file synced and create a symlink to it at the default location.
+- When the argument to `--db` contains neither `.` nor directory separator, it's considered a _name_ and is resolved as the matching file with `.db` extension within the default DB directory.
+- When invoked specifically as `buku --db`, the program prints out the list of DB names in the default DB directory.
 - When running Bukuserver (webUI), alternative DB file can be specified via [`BUKUSERVER_DB_FILE` environment variable](https://github.com/jarun/buku/tree/master/bukuserver#configuration). Additionally, the [Bukuserver runner script](https://github.com/jarun/buku/wiki/Bukuserver-(WebUI)#runner-script) supports switching between DB files within the default Buku DB folder.
 - In the interactive shell mode, the `DB` command can be used to similarly switch between DB files by name. (You can use non-standard extensions by specifying them, and switch directories by specifying a path – absolute or relative to the current DB. `~.` stands for the default database.)
