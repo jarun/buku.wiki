@@ -1,9 +1,10 @@
 #### General
 
 - The database file is stored in:
-  - `$XDG_DATA_HOME/buku/bookmarks.db`, if `XDG_DATA_HOME` is defined (first preference) or
-  - `$HOME/.local/share/buku/bookmarks.db`, if `HOME` is defined (second preference) or
-  - `%APPDATA%\buku\bookmarks.db` on Windows or
+  - `$BUKU_DEFAULT_DBDIR/bookmarks.db`, if `BUKU_DEFAULT_DBDIR` is defined (first preference), or
+  - `$XDG_DATA_HOME/buku/bookmarks.db`, if `XDG_DATA_HOME` is defined (second preference), or
+  - `$HOME/.local/share/buku/bookmarks.db`, if `HOME` is defined (third preference), or
+  - `%APPDATA%\buku\bookmarks.db`, if you are on Windows and `APPDATA` is defined (fourth preference), or
   - the current directory.
 - If the URL contains characters like `;`, `&` or brackets, they may be interpreted specially by the shell. To prevent this, place the URL within single or double quotes (`'`/`"`).
 - URLs are unique in DB. The same URL cannot be added twice.
