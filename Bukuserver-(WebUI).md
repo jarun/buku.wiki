@@ -32,6 +32,7 @@ BUKUSERVER_THEME=slate
 BUKUSERVER_DISABLE_FAVICON=false
 BUKUSERVER_OPEN_IN_NEW_TAB=true
 ```
+Note that `BUKU_DEFAULT_DBDIR` can be used to specify an alternative DB directory.
 
 ## Screenshots
 
