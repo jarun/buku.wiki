@@ -2,7 +2,7 @@ Buku includes a companion Web-application, Bukuserver (it requires additional de
 
 Check out [Bukuserver README file](https://github.com/jarun/buku/tree/master/bukuserver#bukuserver) for more information.
 
-<details><summary>Screenshots (from the same README file)</summary>
+<details><summary><h2>Screenshots (from the same README file)</h2></summary>
 
 ![home page](https://github.com/Buku-dev/buku-docs/blob/master/bukuserver/home-page.png?raw=true "home page")  
 _home page_
@@ -18,6 +18,132 @@ _stats page_
 
 ![tags page](https://github.com/Buku-dev/docs/blob/master/bukuserver/tag-page.png?raw=true "tags page")  
 _tags page_
+</details>
+
+<details><summary><h3>More screenshots (<code>default</code> theme)</h3></summary>
+
+![main page](https://github.com/Buku-dev/docs/blob/master/bukuserver/theme-default/main-page.png?raw=true "main page")  
+_main page_
+
+![main page (expanded)](https://github.com/Buku-dev/docs/blob/master/bukuserver/theme-default/main-page-expanded.png?raw=true "main page (expanded)")  
+_main page (expanded)_
+
+![bookmarks list](https://github.com/Buku-dev/docs/blob/master/bukuserver/theme-default/bookmarks.png?raw=true "bookmarks list")  
+_bookmarks list_
+
+![bookmarks list (filtered, 'full' URL render mode)](https://github.com/Buku-dev/docs/blob/master/bukuserver/theme-default/bookmarks-filtered.png?raw=true "bookmarks list (filtered, 'full' URL render mode)")  
+_bookmarks list (filtered, 'full' URL render mode)_
+
+![bookmarklet popup (create bookmark)](https://github.com/Buku-dev/docs/blob/master/bukuserver/theme-default/bookmark-create-popup.png?raw=true "bookmarklet popup (create bookmark)")  
+_bookmarklet popup (create bookmark)_
+
+![bookmarklet popup (edit bookmark)](https://github.com/Buku-dev/docs/blob/master/bukuserver/theme-default/bookmark-edit-popup.png?raw=true "bookmarklet popup (edit bookmark)")  
+_bookmarklet popup (edit bookmark)_
+
+![bookmarklet popup (view bookmark)](https://github.com/Buku-dev/docs/blob/master/bukuserver/theme-default/bookmark-view-popup.png?raw=true "bookmarklet popup (view bookmark)")  
+_bookmarklet popup (view bookmark)_
+
+![bookmark create dialog](https://github.com/Buku-dev/docs/blob/master/bukuserver/theme-default/bookmark-create-dialog.png?raw=true "bookmark create dialog")  
+_bookmark create dialog_
+
+![bookmark edit dialog](https://github.com/Buku-dev/docs/blob/master/bukuserver/theme-default/bookmark-edit-dialog.png?raw=true "bookmark edit dialog")  
+_bookmarklet popup (edit bookmark)_
+
+![bookmark view dialog (random entry)](https://github.com/Buku-dev/docs/blob/master/bukuserver/theme-default/bookmark-view-dialog.png?raw=true "bookmark view dialog (random entry)")  
+_bookmark view dialog (random entry)_
+
+![bookmark create page (accessible from bookmark view/edit page)](https://github.com/Buku-dev/docs/blob/master/bukuserver/theme-default/bookmark-create.png?raw=true "bookmark create page (accessible from bookmark view/edit page)")  
+_bookmark create page (accessible from bookmark view/edit page)_
+
+![bookmark edit page (accessible from bookmark view page)](https://github.com/Buku-dev/docs/blob/master/bukuserver/theme-default/bookmark-edit.png?raw=true "bookmark edit page (accessible from bookmark view page)")  
+_bookmark edit page (accessible from bookmark view page)_
+
+![bookmark view page (accessible via link in view dialog / “bookmark saved” message)](https://github.com/Buku-dev/docs/blob/master/bukuserver/theme-default/bookmark-view.png?raw=true "bookmark view page (accessible via link in view dialog / “bookmark saved” message)")  
+_bookmark view page (accessible via link in view dialog / “bookmark saved” message)_
+
+![tags list](https://github.com/Buku-dev/docs/blob/master/bukuserver/theme-default/tags.png?raw=true "tags list")  
+_tags list_
+
+![tag edit page](https://github.com/Buku-dev/docs/blob/master/bukuserver/theme-default/tag-edit.png?raw=true "tag edit page")  
+_tag edit page_
+
+![success message (“bookmark saved”, linked to the saved record)](https://github.com/Buku-dev/docs/blob/master/bukuserver/theme-default/message-success.png?raw=true "success message (“bookmark saved”, linked to the saved record)")  
+_success message (“bookmark saved”, linked to the saved record)_
+
+![error message (“invalid filter value”)](https://github.com/Buku-dev/docs/blob/master/bukuserver/theme-default/message-failure.png?raw=true "error message (“invalid filter value”)")  
+_error message (“invalid filter value”)_
+
+![stats page](https://github.com/Buku-dev/docs/blob/master/bukuserver/theme-default/stats.png?raw=true "stats page")  
+_stats page_
+
+![stats page (chart hovered)](https://github.com/Buku-dev/docs/blob/master/bukuserver/theme-default/stats-hover.png?raw=true "stats page (chart hovered)")  
+_stats page (chart hovered)_
+
+![stats page (full list dialog)](https://github.com/Buku-dev/docs/blob/master/bukuserver/theme-default/stats-dialog.png?raw=true "stats page (full list dialog)")  
+_stats page (full list dialog)_
+</details>
+
+<details><summary><h3>More screenshots (<code>slate</code> theme)</h3></summary>
+
+![main page](https://github.com/Buku-dev/docs/blob/master/bukuserver/theme-slate/main-page.png?raw=true "main page")  
+_main page_
+
+![main page (expanded)](https://github.com/Buku-dev/docs/blob/master/bukuserver/theme-slate/main-page-expanded.png?raw=true "main page (expanded)")  
+_main page (expanded)_
+
+![bookmarks list](https://github.com/Buku-dev/docs/blob/master/bukuserver/theme-slate/bookmarks.png?raw=true "bookmarks list")  
+_bookmarks list_
+
+![bookmarks list (filtered, 'full' URL render mode)](https://github.com/Buku-dev/docs/blob/master/bukuserver/theme-slate/bookmarks-filtered.png?raw=true "bookmarks list (filtered, 'full' URL render mode)")  
+_bookmarks list (filtered, 'full' URL render mode)_
+
+![bookmarklet popup (create bookmark)](https://github.com/Buku-dev/docs/blob/master/bukuserver/theme-slate/bookmark-create-popup.png?raw=true "bookmarklet popup (create bookmark)")  
+_bookmarklet popup (create bookmark)_
+
+![bookmarklet popup (edit bookmark)](https://github.com/Buku-dev/docs/blob/master/bukuserver/theme-slate/bookmark-edit-popup.png?raw=true "bookmarklet popup (edit bookmark)")  
+_bookmarklet popup (edit bookmark)_
+
+![bookmarklet popup (view bookmark)](https://github.com/Buku-dev/docs/blob/master/bukuserver/theme-slate/bookmark-view-popup.png?raw=true "bookmarklet popup (view bookmark)")  
+_bookmarklet popup (view bookmark)_
+
+![bookmark create dialog](https://github.com/Buku-dev/docs/blob/master/bukuserver/theme-slate/bookmark-create-dialog.png?raw=true "bookmark create dialog")  
+_bookmark create dialog_
+
+![bookmark edit dialog](https://github.com/Buku-dev/docs/blob/master/bukuserver/theme-slate/bookmark-edit-dialog.png?raw=true "bookmark edit dialog")  
+_bookmarklet popup (edit bookmark)_
+
+![bookmark view dialog (random entry)](https://github.com/Buku-dev/docs/blob/master/bukuserver/theme-slate/bookmark-view-dialog.png?raw=true "bookmark view dialog (random entry)")  
+_bookmark view dialog (random entry)_
+
+![bookmark create page (accessible from bookmark view/edit page)](https://github.com/Buku-dev/docs/blob/master/bukuserver/theme-slate/bookmark-create.png?raw=true "bookmark create page (accessible from bookmark view/edit page)")  
+_bookmark create page (accessible from bookmark view/edit page)_
+
+![bookmark edit page (accessible from bookmark view page)](https://github.com/Buku-dev/docs/blob/master/bukuserver/theme-slate/bookmark-edit.png?raw=true "bookmark edit page (accessible from bookmark view page)")  
+_bookmark edit page (accessible from bookmark view page)_
+
+![bookmark view page (accessible via link in view dialog / “bookmark saved” message)](https://github.com/Buku-dev/docs/blob/master/bukuserver/theme-slate/bookmark-view.png?raw=true "bookmark view page (accessible via link in view dialog / “bookmark saved” message)")  
+_bookmark view page (accessible via link in view dialog / “bookmark saved” message)_
+
+![tags list](https://github.com/Buku-dev/docs/blob/master/bukuserver/theme-slate/tags.png?raw=true "tags list")  
+_tags list_
+
+![tag edit page](https://github.com/Buku-dev/docs/blob/master/bukuserver/theme-slate/tag-edit.png?raw=true "tag edit page")  
+_tag edit page_
+
+![success message (“bookmark saved”, linked to the saved record)](https://github.com/Buku-dev/docs/blob/master/bukuserver/theme-slate/message-success.png?raw=true "success message (“bookmark saved”, linked to the saved record)")  
+_success message (“bookmark saved”, linked to the saved record)_
+
+![error message (“invalid filter value”)](https://github.com/Buku-dev/docs/blob/master/bukuserver/theme-slate/message-failure.png?raw=true "error message (“invalid filter value”)")  
+_error message (“invalid filter value”)_
+
+![stats page](https://github.com/Buku-dev/docs/blob/master/bukuserver/theme-slate/stats.png?raw=true "stats page")  
+_stats page_
+
+![stats page (chart hovered)](https://github.com/Buku-dev/docs/blob/master/bukuserver/theme-slate/stats-hover.png?raw=true "stats page (chart hovered)")  
+_stats page (chart hovered)_
+
+![stats page (full list dialog)](https://github.com/Buku-dev/docs/blob/master/bukuserver/theme-slate/stats-dialog.png?raw=true "stats page (full list dialog)")  
+_stats page (full list dialog)_
 </details>
 
 # Runner script
@@ -36,17 +162,17 @@ Note that `BUKU_DEFAULT_DBDIR` can be used to specify an alternative DB director
 
 ## Screenshots
 
-![DB selection dialog](https://github.com/user-attachments/assets/9bb3e1e3-73a6-49fb-b6b0-0cd38b894ab4 "DB selection dialog")  
+![DB selection dialog](https://github.com/Buku-dev/docs/raw/master/bukuserver/runner-script/db-selection.png "DB selection dialog")  
 _DB selection dialog – shown on startup (unless no DB files were found); initially the previous DB is selected_
 
-![DB creation dialog](https://github.com/user-attachments/assets/5e7ce88d-cb54-4ec8-98e2-07d8b15ae89e "DB creation dialog")  
+![DB creation dialog](https://github.com/Buku-dev/docs/raw/master/bukuserver/runner-script/db-creation.png "DB creation dialog")  
 _DB creation dialog – shown if no DB was selected (or none found)_
 
-![DB exists](https://github.com/user-attachments/assets/e4130f16-4501-4d90-b5e7-6cc823764fdb "DB exists")  
+![DB exists](https://github.com/Buku-dev/docs/raw/master/bukuserver/runner-script/existing-db-confirmation.png "DB exists")  
 _A confirmation dialog is shown if new DB name is taken already_
 
-![DB naming error](https://github.com/user-attachments/assets/7a38b660-529b-4ef5-bbcd-756531bb74fe "DB naming error")  
+![DB naming error](https://github.com/Buku-dev/docs/raw/master/bukuserver/runner-script/invalid-db-error.png "DB naming error")  
 _DB name must be a valid filename, sans the `.db` extension (invalid chars: `/` on Linux, or any of `<>:"/\|?*` on Windows)_
 
-![no-GUI mode](https://github.com/user-attachments/assets/6183b0c7-7ea4-445d-a90d-082aec72f67f "no-GUI mode")  
+![no-GUI mode](https://github.com/Buku-dev/docs/raw/master/bukuserver/runner-script/non-gui.png "no-GUI mode")  
 _DB selection prompt in console shell/no-GUI mode (`BUKU_NOGUI=y`)_
