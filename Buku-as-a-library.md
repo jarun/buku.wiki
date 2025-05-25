@@ -1,3 +1,5 @@
+[_**API documentation**_](https://buku.readthedocs.io/en/latest/?badge=latest)
+
 `buku` is developed as a powerful python library for bookmark management. All functionality are available through carefully designed APIs. `main()` is a good usage example. It's also possible to use a custom database file in multi-user scenarios. Check out the documentation for the following APIs which accept an optional argument as database.
 
 ```python
