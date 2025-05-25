@@ -1,6 +1,8 @@
 Buku includes a companion Web-application, Bukuserver (it requires additional dependencies; the package should be installed with `server` extra, i.e. `pip install buku[server]`).
 
-Check out [Bukuserver README file](https://github.com/jarun/buku/tree/master/bukuserver#bukuserver) for more information.
+**_Warning:_ Bukuserver is not meant to be exposed directly to external network (use a Web-server like [nginx](https://nginx.org) to reverse-proxy it instead). Any security features such as password protection need to be applied via the reverse-proxy Web-server.**
+
+Check out [Bukuserver README file](https://github.com/jarun/buku/blob/master/bukuserver/README.md) for more information.
 
 <details><summary><h2>Screenshots (from the same README file)</h2></summary>
 
