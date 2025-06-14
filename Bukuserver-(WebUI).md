@@ -148,6 +148,14 @@ _stats page (chart hovered)_
 _stats page (full list dialog)_
 </details>
 
+# HTTP API
+Bukuserver includes an HTTP API (mostly JSON-based). You can find a brief description [in Bukuserver README file](https://github.com/jarun/buku/blob/master/bukuserver/README.md#api); and more thorough documentation is available in the app itself, via the `/apidocs` endpoint. (The static version is located [in `bukuserver/apidocs/` subdirectory of the repo](https://github.com/jarun/buku/tree/master/bukuserver/apidocs).)
+
+<details><summary><h3>Interactive API documentation screenshot (from the README file)</h3></summary>
+
+![apidocs](https://github.com/Buku-dev/docs/blob/master/bukuserver/apidocs.png?raw=true)
+</details>
+
 # Runner script
 
 Since [configuring Bukuserver](https://github.com/jarun/buku/tree/master/bukuserver#configuration) requires setting up [environment variables](https://en.wikipedia.org/wiki/Environment_variable), and it has no builtin support for switching databases, a [runner script](https://github.com/jarun/buku/blob/master/bukuserver-runner/buku-server.py) was made. (It's quite convenient for managing multiple databases, both for normal use and during development.)
