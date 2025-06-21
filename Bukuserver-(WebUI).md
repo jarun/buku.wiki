@@ -36,6 +36,12 @@ _bookmarks list_
 ![bookmarks list (filtered, 'full' URL render mode)](https://github.com/Buku-dev/docs/blob/master/bukuserver/theme-default/bookmarks-filtered.png?raw=true "bookmarks list (filtered, 'full' URL render mode)")  
 _bookmarks list (filtered, 'full' URL render mode)_
 
+![bookmarks list (sorted)](https://github.com/Buku-dev/docs/blob/master/bukuserver/theme-default/bookmarks-sorted.png?raw=true "bookmarks list (sorted)")  
+_bookmarks list (sorted)_
+
+![bookmarks list (reordered)](https://github.com/Buku-dev/docs/blob/master/bukuserver/theme-default/bookmarks-reordered.png?raw=true "bookmarks list (reordered)")  
+_bookmarks list (reordered)_
+
 ![bookmarklet popup (create bookmark)](https://github.com/Buku-dev/docs/blob/master/bukuserver/theme-default/bookmark-create-popup.png?raw=true "bookmarklet popup (create bookmark)")  
 _bookmarklet popup (create bookmark)_
 
@@ -98,6 +104,12 @@ _bookmarks list_
 
 ![bookmarks list (filtered, 'full' URL render mode)](https://github.com/Buku-dev/docs/blob/master/bukuserver/theme-slate/bookmarks-filtered.png?raw=true "bookmarks list (filtered, 'full' URL render mode)")  
 _bookmarks list (filtered, 'full' URL render mode)_
+
+![bookmarks list (sorted)](https://github.com/Buku-dev/docs/blob/master/bukuserver/theme-slate/bookmarks-sorted.png?raw=true "bookmarks list (sorted)")  
+_bookmarks list (sorted)_
+
+![bookmarks list (reordered)](https://github.com/Buku-dev/docs/blob/master/bukuserver/theme-slate/bookmarks-reordered.png?raw=true "bookmarks list (reordered)")  
+_bookmarks list (reordered)_
 
 ![bookmarklet popup (create bookmark)](https://github.com/Buku-dev/docs/blob/master/bukuserver/theme-slate/bookmark-create-popup.png?raw=true "bookmarklet popup (create bookmark)")  
 _bookmarklet popup (create bookmark)_
