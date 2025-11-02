@@ -1,4 +1,4 @@
-We use [tox](http://readthedocs.org/docs/tox/) to manage virtualenvs and run tests.
+We use [tox](http://readthedocs.org/docs/tox/) to manage virtualenvs and run tests (locally; CI tests are run by [CircleCI](https://circleci.com/docs/guides/getting-started/introduction-to-yaml-configurations/) as per [the CI config file](https://github.com/jarun/buku/blob/master/.circleci/config.yml)).
 
         $ pip install tox
 
