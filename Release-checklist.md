@@ -1,4 +1,4 @@
-1. Update `__version__` in `buku`
+1. Update `__version__` in `buku.py`
 2. Update date and version in `buku.1`
 3. Update User Agent
 4. Make sure help text in `README.md` is up-to-date
